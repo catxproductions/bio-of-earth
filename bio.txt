@@ -1,41 +1,70 @@
-Photosynthesis 4.1 
+Photosynthesis 4.1
 Page 98-101
-Directions: As you read Lesson 4.1, Energy and Life, answer the following questions in complete sentences. Use information from the reading to support your answers. Pay attention to vocabulary, diagrams, and examples throughout the section.
-Part 1: Chemical Energy and ATP
-1. What is energy? Energy is the property of matter and radiation which is manifest as a capacity to perform
-2. Identify three activities that cells perform that require energy.:
-3. What are three different forms of energy?:
-4. How is energy stored in chemical compounds?:
-Part 2: Storing Energy
-5. What does ATP stand for?:
-6. What are the three components that make up an ATP molecule?:
-7. Which part of the ATP molecule is important for its ability to store and release energy?:
-8. What does ADP stand for?:
-9. How is the structure of ATP different from the structure of ADP?:
-10. What must be added to ADP to produce ATP?:
-Part 3: Releasing Energy
-11. How does an ATP molecule release energy?:
-12. What two products are formed when ATP loses its third phosphate group?:
-13. Why does the textbook compare ATP and ADP to rechargeable batteries?:
-ATP represents:
-ADP represents:
-14. Explain how a cell can convert ADP back into ATP.
-Part 4: How Cells Use ATP
-15. How is ATP used during active transport?:
-16. How does ATP help organisms move?:
-17. Why don't cells store large amounts of ATP for long-term energy use?:
-18. What molecule mentioned in the reading is better suited for storing larger amounts of energy?:
-19. Where do cells obtain the energy needed to regenerate ATP?:
-Part 5: Heterotrophs and Autotrophs
-20. What is the original source of energy for nearly all life on Earth?:
-21. What is photosynthesis?:
-22. During photosynthesis, what form of energy is converted into chemical energy?:
-23. In what type of biological molecule is this chemical energy stored during photosynthesis?:
-Part 6: Apply Your Understanding
-Use what you learned in the reading to answer the following questions. These questions require you to apply your knowledge rather than simply locate an answer in the textbook.
 
-24. Making Connections: A student is running during PE. Explain why their muscle cells must continuously regenerate ATP during exercise.:
-25. Predict: Imagine a cell suddenly loses its ability to produce ATP. Identify two cellular processes that would be affected and explain how this could impact the cell's ability to maintain homeostasis.:
-26. Analyze: A rabbit eats grass, and a hawk eats the rabbit. Explain how the energy used by the hawk originally came from the sun.:
-27. Evaluate: A student claims, “Plants do not need ATP because they get their energy directly from sunlight.” Explain why this statement is incorrect.:
-28. Summarize: In 3–5 sentences, explain the relationship between sunlight, glucose, ATP, and the energy living organisms need to survive.:
+Part 1: Chemical Energy and ATP
+
+1. Energy is the ability to do work or cause change. Cells use it to stay active and carry out life processes.
+
+2. Cells use energy for active transport, making proteins, and movement. They also need energy for growth and cell division.
+
+3. Common forms of energy include light, heat, and chemical energy. Some examples, like electricity or motion, also show up in the cell.
+
+4. Energy is stored in chemical compounds in the bonds between atoms. When those bonds are broken, the stored energy can be released.
+
+Part 2: Storing Energy
+
+5. ATP stands for adenosine triphosphate. It is the main energy-carrying molecule in cells.
+
+6. ATP is made of adenine, ribose, and three phosphate groups. The ribose is a sugar, and the adenine is a nitrogenous base.
+
+7. The three phosphate groups store and release the molecule's energy. The bond between the second and third phosphate is especially important.
+
+8. ADP stands for adenosine diphosphate. It is like a lower-energy version of ATP.
+
+9. ATP has three phosphate groups, while ADP has only two. ATP is therefore more useful for quick energy transfer.
+
+10. A third phosphate group must be added to ADP. This process requires energy from food or sunlight.
+
+Part 3: Releasing Energy
+
+11. ATP releases energy when it loses its third phosphate group. Breaking that phosphate bond makes the energy available for the cell.
+
+12. ATP forms ADP and an inorganic phosphate group. These are the two products after ATP loses the third phosphate.
+
+13. ATP represents a charged battery because it contains usable energy. ADP represents a partially used battery that can be charged again.
+
+14. A cell changes ADP back into ATP by adding a phosphate group. It gets the energy needed for this process from food or from photosynthesis.
+
+Part 4: How Cells Use ATP
+
+15. During active transport, ATP provides energy to move materials against the concentration gradient. This helps maintain the conditions the cell needs.
+
+16. ATP helps organisms move by supplying energy for muscle contractions. It also powers movement in structures such as cilia and flagella.
+
+17. Cells do not store large amounts of ATP because it is not very good for long-term storage. It is better for providing quick, on-demand energy.
+
+18. Glucose is better suited for storing larger amounts of energy. Cells can use it to regenerate many ATP molecules.
+
+19. Cells obtain the energy for regenerating ATP from food molecules or from sunlight through photosynthesis. They break down or use those energy sources through cellular processes.
+
+Part 5: Heterotrophs and Autotrophs
+
+20. The original source of energy for nearly all life on Earth is the sun. Sunlight powers photosynthesis and the start of most food chains.
+
+21. Photosynthesis is the process plants use to capture light energy and store it in sugars. It mainly produces glucose and oxygen.
+
+22. During photosynthesis, light energy is converted into chemical energy. This energy becomes stored in glucose.
+
+23. The chemical energy is stored in carbohydrate molecules. Glucose is the main example of this biological molecule.
+
+Part 6: Apply Your Understanding
+
+24. Running muscles use ATP quickly as the cells contract. My muscle cells must keep making ATP so I can continue moving and not get tired right away.
+
+25. A cell that lost ATP production could not perform active transport or make proteins. This would make it difficult to maintain homeostasis and could cause the cell to die.
+
+26. Grass captures energy from the sun through photosynthesis and stores it in glucose. The rabbit gets that energy by eating grass, and the hawk gets it by eating the rabbit.
+
+27. Plants do need ATP because sunlight does not directly power every cellular process. They make ATP through cellular respiration and use it to grow, transport materials, and perform other activities.
+
+28. Sunlight provides energy for plants to make glucose during photosynthesis. Glucose stores chemical energy that can be used to produce ATP. Cells use ATP as their quick energy source to carry out life processes. Living organisms need this flow of energy to grow, move, repair themselves, and stay alive.
